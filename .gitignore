@@ -1,0 +1,25 @@
+# 构建产物
+build/
+build-*/
+out/
+Debug/
+Release/
+x64/
+
+# IDE 本地配置
+.qtcreator/
+CMakeLists.txt.user*
+*.user
+
+# 二进制 / 中间件
+*.exe
+*.dll
+*.lib
+*.obj
+*.pdb
+*.ilk
+
+# 系统垃圾
+Thumbs.db
+Desktop.ini
+.DS_Store
